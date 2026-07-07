@@ -1,7 +1,7 @@
 ---
 
-**ZElektrik-LIB** – open-source knižnica pre KiCad
+**Z-Elektrik/LIB** – open-source knižnica pre KiCad
 
-Symboly, púzdra a 3D modely vytvárané s dôrazom na jednotné názvoslovie, parametrický návrh, vyrobiteľnosť a jednoduché opakované použitie.
+Zbierka symbolov, puzdier, 3D modelov a dokumentovaných pravidiel pre tvorbu elektronických návrhov so zameraním na jednotné názvoslovie, parametrický návrh a opakované použitie.
 
-Dokumentácia je udržiavaná spolu so zdrojovými súbormi projektu.
+Udržiavané v systéme Git a všetky zdrojové súbory sú dostupné v hlavnom repozitári.
