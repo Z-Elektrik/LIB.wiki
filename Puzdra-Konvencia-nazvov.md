@@ -37,6 +37,7 @@ Prefix začína "CON" a pokračuje kategóriou konektora
 |CONWTB | PCB konektory určené pre krimpované vodiče v plastovom housingu (Wire-to-Board).|
 |CONB2B | Konektory určené výhradne na spojenie dvoch PCB.|
 |CONFFC | FFC/FPC konektory pre ploché flexibilné káble.|
+|CONFST | Faston konektory a kontakty.|
 |CONUSB | USB konektory všetkých štandardov.|
 |CONRJ | Modulárne telekomunikačné konektory RJxx.|
 |CONJCK | Audio a DC jack konektory.|
