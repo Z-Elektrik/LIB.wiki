@@ -44,7 +44,7 @@ Prefix začína "CON" a pokračuje kategóriou konektora
 |CONRF | Koaxiálne RF konektory.|
 |CONTRM | Svorkovnice, kde sa vodič upína priamo skrutkou alebo pružinou.|
 |CONDSB | D-Sub konektory.|
-|CONCRC | Kruhové konektory (DIN, M8, M12, GX...).|
+|CONCRC | Kruhové konektory (XLR, DIN, M8, M12, GX...).|
 |CONCRD | Konektory pre pamäťové alebo identifikačné karty (SD, microSD, SIM...).|
 |CONPWR | Napájacie konektory, ktoré nespadajú do iných kategórií (XT60, Anderson, IEC, barrel...).|
 
