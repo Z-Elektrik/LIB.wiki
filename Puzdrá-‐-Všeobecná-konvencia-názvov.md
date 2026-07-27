@@ -27,6 +27,7 @@ Určuje základnú kategóriu komponentu prípadne aj podkategóriu daného prvk
 Napríklad: **CAP**C1608, **RES**AH60W768P250D630L, **CONHDR**VF64W254P1200X508Y780H-12N, ...
 
 Zoznam je na stránke [[Základné predpony puzdier]]
+
 ---
 
 
@@ -38,12 +39,17 @@ Napríklad: Typ puzdra, rozmer vývodov, rozteč vývodov, orientácia (horizont
 
 Napríklad: CAP**C**1608, RES**AH60W768P**250D630L, CONHDR**VF64W254P**1200X508Y780H-12N, ...
 
+---
+
+
 
 **Typ puzdra**
 
 Tokeny: **C, M, P, AE, B, ...**
 
-Chip, Molded, Polarised, Aluminum Electrolytic, Button, ...
+* _Chip, Molded, Polarised, Aluminum Electrolytic, Button, ..._
+
+---
 
 
 
@@ -51,7 +57,11 @@ Chip, Molded, Polarised, Aluminum Electrolytic, Button, ...
 
 Tokeny: **A, R**
 
+* _Axial, Radial_
+
 Viac: [[Puzdrá ‐ Všeobecná definícia orientácie vývodov]]
+
+---
 
 
 
@@ -59,7 +69,11 @@ Viac: [[Puzdrá ‐ Všeobecná definícia orientácie vývodov]]
 
 Token: **W**
 
+* _Width_
+
 Viac: [[Puzdrá - Všeobecný rozmer vývodov]]
+
+---
 
 
 
@@ -67,8 +81,12 @@ Viac: [[Puzdrá - Všeobecný rozmer vývodov]]
 
 Token: **P**
 
+* _Pitch_
+
 Viac: [[Puzdrá - Všeobecná rozteč vývodov]]
+
 ---
+
 
 
 
@@ -76,13 +94,14 @@ Viac: [[Puzdrá - Všeobecná rozteč vývodov]]
 
 Tokeny: **X, Y, H, D, L**
 
-Rozmer X a Y, výška, priemer, dĺžka
+* _Rozmer X a Y, výška, priemer, dĺžka_
 
 Primárny rozmer určuje fyzické rozmery tela komponentu bez spájkovacích vývodov.
 
 Napríklad: CAPC**1608**, RESAH60W768P**250D630L**, CONHDRVF64W254P**1200X508Y780H**-12N, ...
 
 Viac: [[Puzdrá - Všeobecný primárny rozmer]]
+
 ---
 
 
@@ -93,31 +112,40 @@ Udáva celkový počet vývodov puzdra, alebo pri symetrických počet radov X p
 Napríklad: CAPC1608, RESAH60W768P250D630L, CONHDRVF64W254P1200X508Y780H**-12**N, ...
 
 Viac: [[Puzdrá ‐ Všeobecný počet vývodov]]
+
 ---
 
 
 ### Hustota
+Tokeny: **L, N, M**
+
+* _Least, Nominal, Most_
 
 Hustota určuje požadovanú úroveň zhustenia vývodov a spájkovacích plôch vzhľadom na mechanické rozmery komponentu.
 
 Napríklad: CAPC1608, RESAH60W768P250D630L, CONHDRVF64W254P1200X508Y780H-12**N**, ...
 
 Viac: [[Puzdrá ‐ Všeobecná definícia hustoty]]
+
 ---
 
 
 ### Vlastnosti Návrhu
+
 ---
 
 
 ### SpôsobMontáže
+
 ---
 
 
 ### Výrobca
 
-
+---
 
 Názvoslovie, ktoré svoje špecifické definície je detailnejšie popísané nižšie.
+
 ---
+
 [[Puzdrá ‐ konvencia názvov pre konektory]]
