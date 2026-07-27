@@ -1,0 +1,23 @@
+# Všeobecný primárny rozmer
+
+Primárny rozmer je prvý rozmerový údaj v názve puzdra a určuje fyzické rozmery tela komponentu bez spájkovacích vývodov.
+
+Jeho význam závisí od konkrétnej kategórie komponentu.
+
+
+
+Použité tokeny:
+Token | Význam | Príklad
+-- | -- | --
+**X** | rozmer v osi X | 1250X
+**Y** | rozmer v osi Y | 508Y
+**D** | priemer kruhového tela | 1200D
+**H** | výška komponentu | 780H
+
+
+
+Príklady:
+* **RESC1608** - Rezistor veľkosti 1,6mm x 0,8mm.
+* **CAPC3216** - Kondenzátor veľkosti 3,2 x 1,6mm.
+* **CONHDRVF64W254P1250X508Y780H-2x20N** - konektor s veľkosťou tela 12,5 x 5,08mm a výškou 7,8mm
+
