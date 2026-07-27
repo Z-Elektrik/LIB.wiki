@@ -25,8 +25,6 @@ kde písmeno za hodnotou určuje význam parametra.
 
 # Predpony puzdier
 
-## Konektory
-
 Prefix začína **CON** a pokračuje kategóriou konektora.
 
 | Prefix | Popis kategórie |
@@ -170,23 +168,14 @@ Počet vývodov sa zapisuje spolu s počtom radov (nie pre kruhové, DC, USB a R
 
 Formát: **<PocetRadov>x<PocetVyvodovNaRad><Hustota>**
 
-
 Príklady:
 
 | Formát | Význam |
 |---|---|
-| **1x44L** | jeden rad, 44 vývodov, nízka hustota |
-| **2x6N** | dva rady, 6 vývodov v každom rade, normálna hustota |
-| **2x10M** | dva rady, 10 vývodov v každom rade, vysoká hustota |
-| **8N** | 8 vývodov, normálna hustota |
-
-Použité označenie hustoty:
-
-| Token | Význam |
-|---|---|
-| **L** | Low density |
-| **N** | Normal density |
-| **M** | Most density |
+| **1x44** | jeden rad, 44 vývodov, nízka hustota |
+| **2x6** | dva rady, 6 vývodov v každom rade, normálna hustota |
+| **2x10** | dva rady, 10 vývodov v každom rade, vysoká hustota |
+| **8** | 8 vývodov, normálna hustota |
 
 Počet vývodov preto nepredstavuje celkový počet kontaktov samostatne, ale vždy obsahuje informáciu o počte radov a rozložení kontaktov.
 
@@ -196,7 +185,7 @@ Počet vývodov preto nepredstavuje celkový počet kontaktov samostatne, ale v�
 
 
 Ďalšie časti názvu:
-
+- hustota,
 - vlastnosti návrhu,
 - spôsob montáže,
 - výrobca
