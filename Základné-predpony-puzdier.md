@@ -29,22 +29,3 @@ Predpona by mala byt dostatočne všeobecná, aby pokrývala celú skupinu kompo
 | REL | Relé | |
 | VAR | Varistor | |
 | SPK | Reproduktor / akustický prvok | |
-
----
-
-## Rozdelenie podľa mechanického vyhotovenia
-
-Ak základná predpona nedokáže jednoznačne opísať mechanické vyhotovenie komponentu, môže byt doplnená parametrom.
-
-Príklady:
-
-_**RESC....** - SMD Čip rezistor_
-
-_**RESAV60W200X500** - THD axiálny rezistor vo vertikálnom osadení._
-
-_**LEDRD50W500D** - Radiálna LED s kruhovým telom._
-
-
-Zásada
-
-Parametre predpony sa používajú iba vtedy, ak prinášajú dodatočnú informáciu, ktorú nie je možné odvodiť zo samotnej kategórie komponentu.
