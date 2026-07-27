@@ -1,27 +1,10 @@
-# Základná štruktúra názvu
+# Puzdrá - konektory
 
+Názvy vychádzajú zo všeobecných konvencií.
 
-
-**'<Predpona_Puzdra><Parametre><PrimárnyRozmer>-<PočetVývodov><Hustota>_<VlastnostiNávrhu><SpôsobMontáže>_<Výrobca>'**
-
-
-Nie všetky časti názvu sú povinné.
-
-Jednotlivé časti sa používajú iba vtedy, ak poskytujú jednoznačnú a užitočnú informáciu o danom puzdre.
-
-Všetky číselné parametre používajú jednotný formát:
-
-**<hodnota><token>**
-
-Príklady:
-* _64W_
-* _254P_
-* _1200D_
-* _780H_
-
-kde písmeno za hodnotou určuje význam parametra.
-
+Špecifické pre túto kategóriu sú len predpony puzdier, orientácia a typ konektora.
 ---
+
 
 # Predpony puzdier
 
@@ -45,8 +28,8 @@ Prefix začína **CON** a pokračuje kategóriou konektora.
 | **CONCARD** | Konektory pre pamäťové alebo identifikačné karty.<br>Príklad: _SD, microSD, SIM_ |
 | **CONPWR** | Špecializované napájacie konektory, ktoré netvoria samostatnú mechanickú rodinu.<br>Príklad: _XT60, Anderson, IEC_ |
 | **CONPCB** | Pripojovacie rozhrania vytvorené priamo na DPS bez dodatočne osadeného mechanického prvku. Elektrické a mechanické vlastnosti sú definované geometriou medených plôšok, otvorov, kontaktov alebo hranou DPS.<br>Príklad: _PCIe, M.2, ISA, SO-DIMM, Card Edge_ |
-
 ---
+
 
 ## Pravidlo určovania kategórie
 
@@ -60,30 +43,6 @@ Príklady:
 | USB-C PD → CONPWR | USB-C → CONUSB |
 | Phoenix 2-pin pre 24 V → CONPWR | Phoenix → CONTERM |
 | SWD pady → CONHDR | SWD pady → CONPCB |
-
----
-
-# Parametre
-
-## Parametre konektorov
-
-Parametre nasledujú bez oddeľovačov.
-
-Používajú sa iba vtedy, ak sú pre daný typ konektora relevantné.
-
----
-
-## Orientácia vývodov
-* **H** - horizontálna orientácia
-* **V** - vertikálna orientácia
-
-
-Príklad: _CONHDRVF64W254P..._
-
-Význam: CONHDR
-* **V** - vertikálna orientácia
-* **F** - female
-
 ---
 
 
@@ -93,88 +52,5 @@ Význam: CONHDR
 * **G** - neurčené, resp. hermafroditné
 
 Príklad: _CONHDRVF64W254P..._
----
-
-## Priemer vývodu
-
-Token: **W**
-
-označuje priemer majoritných vývodov.
-
-Používa sa iba pre THD komponenty.
-
-Príklad: _64W_ = vývod s priemerom 0,64 mm.
-
----
 
 
-## Rozteč vývodov
-
-Token: **P** označuje pitch (rozteč) majoritných vývodov.
-
-Príklad: _254P_ = rozteč 2,54 mm.
-
----
-
-# Primárny rozmer konektorov
-
-Primárny rozmer určuje fyzické rozmery tela samotného konektora bez spájkovacích vývodov.
-
-Rozmery sú zapisované ako kombinácia parametrov:
-
-* **<hodnota><token>**
-
-
-Použité tokeny:
-
-| Token | Význam | Príklad |
-|---|---|---|
-| **X** | rozmer v osi X | 1250X |
-| **Y** | rozmer v osi Y | 508Y |
-| **D** | priemer kruhového tela | 1200D |
-| **H** | výška komponentu | 780H |
-| **L** | dĺžka komponentu | 2500L |
-
----
-
-## Príklady
-
-### Obdĺžnikové konektory
-
-1250X508Y780H
-
-znamená:
-* šírka tela: 12,50 mm
-* hĺbka tela: 5,08 mm
-* výška tela: 7,80 mm
-
-Príklad kompletného názvu: _CONHDRVF64W254P1250X508Y780H-2x20N_
-
----
-
-### Kruhové konektory
-
-Kruhové konektory nepoužívajú osové rozmery X/Y.
-
-Používa sa priemer: 1200D a výška alebo dĺžka: 2500H
-
-Príklad: _CONCIRCM254P1200D2500H-8V_
-
-
----
-# Počet vývodov
-
-Počet vývodov sa zapisuje spolu s počtom radov (nie pre kruhové, DC, USB a RJ konektory) a hustotou podľa IPC.
-
-Formát: **<PocetRadov>x<PocetVyvodovNaRad><Hustota>**
-
-Príklady:
-
-| Formát | Význam |
-|---|---|
-| **1x44** | jeden rad, 44 vývodov, nízka hustota |
-| **2x6** | dva rady, 6 vývodov v každom rade, normálna hustota |
-| **2x10** | dva rady, 10 vývodov v každom rade, vysoká hustota |
-| **8** | 8 vývodov, normálna hustota |
-
-Počet vývodov preto nepredstavuje celkový počet kontaktov samostatne, ale vždy obsahuje informáciu o počte radov a rozložení kontaktov.
