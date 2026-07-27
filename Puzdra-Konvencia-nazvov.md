@@ -62,14 +62,18 @@ Príklad: _CONHDR**V**F64W254P1250X508H780-12V - konektor header s vertikálne o
 - F - samica (female) - dutinky
 - M - samec (male) - kolíky
 
-Príklad: _CONHDRV**F**64W254P1250X508H780-12V - konektor header s dutinkami
+Príklad: _CONHDRV**F**64W254P1250X508H780-12V - konektor header s dutinkami_
 
 
 Nasleduje parameter rozmery vývodu
+
 xxW - označujúce priemer majoritných vývodov (platí len pre THD!)
 
+
 Ďalším parametrom je 
+
 xxP - označujúce rozteč (Pitch) majoritných vývodov.
+
 
 
 
