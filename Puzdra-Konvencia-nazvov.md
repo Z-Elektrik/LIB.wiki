@@ -12,3 +12,4 @@ IPC normy vznikli v období, keď puzdro predstavovalo najmä návrh medených p
 - zdrojových parametrických dátach.
 
 ---
+[[Puzdrá ‐ konvencia názvov pre konektory]]
