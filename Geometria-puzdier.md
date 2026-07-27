@@ -1,12 +1,12 @@
 # Geometria puzdier
 
-Geometria opisuje fyzické rozmery komponentu.
+Geometria opisuje fyzickÃ© rozmery komponentu.
 
-Jednotlivé rozmery sa zapisujú pod¾a pravidiel konkrétnej kategórie komponentu.
+JednotlivÃ© rozmery sa zapisujÃº podÄ¾a pravidiel konkrÃ©tnej kategÃ³rie komponentu.
 
-Rozmerové kvalifikátory sa uvádzajú za èíselnou hodnotou.
+RozmerovÃ© kvalifikÃ¡tory sa uvÃ¡dzajÃº za ÄÃ­selnou hodnotou.
 
-Príklady:
+PrÃ­klady:
 127P
 64W
 460H
@@ -14,45 +14,44 @@ Príklady:
 
 ---
 
-# Pouívané kvalifikátory
+# PouÅ¾Ã­vanÃ© kvalifikÃ¡tory
 
-| Oznaèenie | Vıznam |
+| OznaÄenie | VÃ½znam |
 |---|---|
-| P | Rozteè vıvodov (Pitch) |
-| W | Rozmer, alebo priemer vıvodu (Width) |
-| L | Dåka komponentu (Length) |
+| P | RozteÄ vÃ½vodov (Pitch) |
+| W | Rozmer, alebo priemer vÃ½vodu (Width) |
+| L | DÄºÅ¾ka komponentu (Length) |
 | D | Priemer komponentu (Diameter) |
-| H | Vıška komponentu (Height) |
+| H | VÃ½Å¡ka komponentu (Height) |
 
 ---
 
-## Príklady
+## PrÃ­klady
 
 Header:
-HDR127P64W381X240X460
+CONHDRV64W127P381X240X460
 
-Vıznam:
-
-- rozteè kontaktov 1,27 mm,
-- šírka vıvodu 0,64 mm,
+VÃ½znam:
+- Å¡Ã­rka vÃ½vodu 0,64 mm (takÅ¾e sa jednÃ¡ o THD konektor),
+- rozteÄ kontaktov 1,27 mm,
 - rozmery tela,
-- vıška 4,60 mm.
+- vÃ½Å¡ka 4,60 mm.
 
 SOIC:
 
 SOIC127P600X175
 
-Vıznam:
+VÃ½znam:
 
-- rozteè vıvodov 1,27 mm,
-- dåka tela 6,00 mm,
-- vıška 1,75 mm.
+- rozteÄ vÃ½vodov 1,27 mm,
+- dÄºÅ¾ka tela 6,00 mm,
+- vÃ½Å¡ka 1,75 mm.
 
-Èip rezistor:
+ÄŒip rezistor:
 
 RESC1608X30
 
-Vıznam:
+VÃ½znam:
 
-- ve¾kos 1608,
-- vıška 0,30 mm.
+- veÄ¾kosÅ¥ 1608,
+- vÃ½Å¡ka 0,30 mm.
