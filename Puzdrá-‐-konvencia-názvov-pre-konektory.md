@@ -162,7 +162,7 @@ Príklad: _CONCIRCM254P1200D2500H-8V_
 
 
 ---
-# Počet vývodov a hustota
+# Počet vývodov
 
 Počet vývodov sa zapisuje spolu s počtom radov (nie pre kruhové, DC, USB a RJ konektory) a hustotou podľa IPC.
 
@@ -178,16 +178,3 @@ Príklady:
 | **8** | 8 vývodov, normálna hustota |
 
 Počet vývodov preto nepredstavuje celkový počet kontaktov samostatne, ale vždy obsahuje informáciu o počte radov a rozložení kontaktov.
-
-
-
-
-
-
-Ďalšie časti názvu:
-- hustota,
-- vlastnosti návrhu,
-- spôsob montáže,
-- výrobca
-
-sú popísané v samostatných kapitolách.
