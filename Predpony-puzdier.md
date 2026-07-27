@@ -1,51 +1,50 @@
 # Predpony puzdier
 
-Predpona puzdra tvorí prvú cast názvu.
+Predpona puzdra tvorÃ­ prvÃº cast nÃ¡zvu.
 
-Urcuje základnú kategóriu komponentu a zároven definuje vıznam dalších castí názvu.
+Urcuje zÃ¡kladnÃº kategÃ³riu komponentu a zÃ¡roven definuje vÃ½znam dalÅ¡Ã­ch castÃ­ nÃ¡zvu.
 
-Predpona by mala byt dostatocne všeobecná, aby pokrıvala celú skupinu komponentov, ale zároven dostatocne jednoznacná pre dalšie spracovanie.
+Predpona by mala byt dostatocne vÅ¡eobecnÃ¡, aby pokrÃ½vala celÃº skupinu komponentov, ale zÃ¡roven dostatocne jednoznacnÃ¡ pre dalÅ¡ie spracovanie.
 
-## Zoznam predpôn
+## Zoznam predpÃ´n
 
-| Predpona | Vıznam | Poznámka |
+| Predpona | VÃ½znam | PoznÃ¡mka |
 |---|---|---|
-| CAP | Kondenzátor (Capacitor) | Rozdelenie podla mechanického vyhotovenia |
-| RES | Rezistor (Resistor) | Cipové, axiálne, radiálne a iné |
-| DIO | Dióda (Diode) | Axiálne, radiálne, vıkonové |
-| LED | LED dióda | Optické komponenty |
-| HDR | Header | Pinové lišty a podobné viacpinové prvky |
-| CON | Konektor (Connector) | Párovacie konektory |
-| JUMP | Prepojka (Jumper) | Konfiguracné prepojky |
+| CAP | KondenzÃ¡tor (Capacitor) | Rozdelenie podla mechanickÃ©ho vyhotovenia |
+| RES | Rezistor (Resistor) | CipovÃ©, axiÃ¡lne, radiÃ¡lne a inÃ© |
+| DIO | DiÃ³da (Diode) | AxiÃ¡lne, radiÃ¡lne, vÃ½konovÃ© |
+| LED | LED diÃ³da | OptickÃ© komponenty |
+| CON | Konektor (Connector) | Konektory |
+| JUMP | Prepojka (Jumper) | KonfiguracnÃ© prepojky |
 | FUS | Poistka (Fuse) | |
 | IND | Induktor / cievka | |
 | OPTO | Optoclen | |
-| MOD | Modul | Samostatné funkcné celky |
-| XTAL | Kryštál | |
-| OSC | Oscilátor | |
-| IC | Integrovanı obvod | Všeobecná kategória |
+| MOD | Modul | SamostatnÃ© funkcnÃ© celky |
+| XTAL | KryÅ¡tÃ¡l | |
+| OSC | OscilÃ¡tor | |
+| IC | IntegrovanÃ½ obvod | VÅ¡eobecnÃ¡ kategÃ³ria |
 | DIP | Puzdro DIP | |
 | SIP | Puzdro SIP | |
-| SW | Prepínac | |
-| REL | Relé | |
+| SW | PrepÃ­nac | |
+| REL | RelÃ© | |
 | VAR | Varistor | |
-| SPK | Reproduktor / akustickı prvok | |
+| SPK | Reproduktor / akustickÃ½ prvok | |
 
 ---
 
-## Rozdelenie podla mechanického vyhotovenia
+## Rozdelenie podla mechanickÃ©ho vyhotovenia
 
-Ak základná predpona nedokáe jednoznacne opísat mechanické vyhotovenie komponentu, môe byt doplnená parametrom.
+Ak zÃ¡kladnÃ¡ predpona nedokÃ¡Å¾e jednoznacne opÃ­sat mechanickÃ© vyhotovenie komponentu, mÃ´Å¾e byt doplnenÃ¡ parametrom.
 
-Príklady:
+PrÃ­klady:
 
-RESC1608 - Cip rezistor velkosti 1608.
+_**RESC1608** - Cip rezistor velkosti 1608._
 
-RESAV200X500 - Axiálny rezistor vo vertikálnom osadení.
+_**RESAV200X500** - AxiÃ¡lny rezistor vo vertikÃ¡lnom osadenÃ­._
 
-LEDRD500 - Radiálna LED s kruhovım telom.
+_**LEDRD500** - RadiÃ¡lna LED s kruhovÃ½m telom._
 
 
-Zásada
+ZÃ¡sada
 
-Parametre predpony sa pouívajú iba vtedy, ak prinášajú dodatocnú informáciu, ktorú nie je moné odvodit zo samotnej kategórie komponentu.
+Parametre predpony sa pouÅ¾Ã­vajÃº iba vtedy, ak prinÃ¡Å¡ajÃº dodatocnÃº informÃ¡ciu, ktorÃº nie je moÅ¾nÃ© odvodit zo samotnej kategÃ³rie komponentu.
