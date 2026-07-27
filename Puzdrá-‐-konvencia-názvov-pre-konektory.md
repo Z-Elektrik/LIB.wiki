@@ -2,7 +2,7 @@
 
 Názvy vychádzajú zo všeobecných konvencií.
 
-Špecifické pre túto kategóriu sú len predpony puzdier, orientácia a typ konektora.
+Špecifické pre túto kategóriu sú len predpony puzdier a typ konektora.
 ---
 
 
