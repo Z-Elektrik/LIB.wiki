@@ -22,7 +22,7 @@ Názvoslovie každého puzdra vychádza z formátu:
 
 Určuje základnú kategóriu komponentu prípadne aj podkategóriu daného prvku.
 
-Napríklad: **CAP**C, **RES**AD, **CONHDR**64W254P1200X508Y780H-12N, ...
+Napríklad: **CAP**C1608, **RES**AH60W768P250D630L, **CONHDR**VF64W254P1200X508Y780H-12N, ...
 
 Zoznam je na stránke [[Základné predpony puzdier]]
 
@@ -32,9 +32,9 @@ Zoznam je na stránke [[Základné predpony puzdier]]
 
 Parametre sú doplnkové informácie k typom puzdier, špecifické pre každú kategóriu.
 
-Napríklad: Typ puzdra, rozteč vývodov, orientácia (horizontal, vertical), Typ (Male, Female, Genderless), atď...
+Napríklad: Typ puzdra, rozmer vývodov, rozteč vývodov, orientácia (horizontal, vertical), Typ (Male, Female, Genderless), atď...
 
-Napríklad: CAP**C**, RES**AD**, CONHDR**64W254P**1200X508Y780H-12N, ...
+Napríklad: CAP**C**1608, RES**AH60W768P**250D630L, CONHDR**VF64W254P**1200X508Y780H-12N, ...
 
 Viac: [[Puzdrá - Všeobecný rozmer vývodov]]
 
@@ -46,6 +46,8 @@ Viac: [[Puzdrá - Všeobecná rozteč vývodov]]
 
 Primárny rozmer určuje fyzické rozmery tela komponentu bez spájkovacích vývodov.
 
+Napríklad: CAPC**1608**, RESAH60W768P**250D630L**, CONHDRVF64W254P**1200X508Y780H**-12N, ...
+
 Viac: [[Puzdrá - Všeobecný primárny rozmer]]
 
 
@@ -54,6 +56,8 @@ Viac: [[Puzdrá - Všeobecný primárny rozmer]]
 
 Udáva celkový počet vývodov puzdra, alebo pri symetrických počet radov X počet vývodov v rade (napr. niektoré konektory)
 
+Napríklad: CAPC1608, RESAH60W768P250D630L, CONHDRVF64W254P1200X508Y780H**-12**N, ...
+
 Viac: [[Puzdrá ‐ Všeobecný počet vývodov]]
 
 
@@ -61,6 +65,8 @@ Viac: [[Puzdrá ‐ Všeobecný počet vývodov]]
 ### Hustota
 
 Hustota určuje požadovanú úroveň zhustenia vývodov a spájkovacích plôch vzhľadom na mechanické rozmery komponentu.
+
+Napríklad: CAPC1608, RESAH60W768P250D630L, CONHDRVF64W254P1200X508Y780H-12**N**, ...
 
 Viac: [[Puzdrá ‐ Všeobecná definícia hustoty]]
 
