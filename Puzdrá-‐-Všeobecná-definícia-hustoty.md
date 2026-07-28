@@ -6,68 +6,49 @@ Vychádza z IPC klasifikácie:
 
 | Token | Názov | Význam |
 |---|---|---|
-| **L** | Low Density | nízka hustota |
-| **N** | Normal Density | štandardná hustota |
-| **M** | Most Density | vysoká hustota |
-
-Hustota ovplyvňuje:
-
-- veľkosť a umiestnenie spájkovacích plôch,
-- veľkosť manipulačnej plochy okolo puzdra,
-- veľkosť plochy okolo otvoru pri THD,
-
+| **L** | Least Density | nízka hustota |
+| **N** | Nominal Density | štandardná hustota |
+| **M** | Maximum Density | vysoká hustota |
 
 ---
 
-# Low Density (L)
 
-Low Density predstavuje návrh s najväčšími výrobnými rezervami.
+## IPC-7351 Density Levels
 
-Používa sa pri:
+Norma IPC-7351 definuje tri úrovne hustoty (Density Levels), ktoré určujú geometriu puzdra – predovšetkým veľkosť medených plôšok, solder filletov a courtyardu. Výber hustoty predstavuje kompromis medzi zabranou plochou DPS, spoľahlivosťou spájkovania a možnosťou opravy.
 
-- veľkých súčiastkach,
-- mechanicky namáhaných aplikáciách,
-- ručnom alebo menej presnom osádzaní,
-- aplikáciách vyžadujúcich vysokú spoľahlivosť.
-
-Typické vlastnosti:
-
-- väčšie plôšky vývodov,
-- väčšie tolerancie,
-- povolené väčšia manipulačná oblasť okolo puzdra
-
-
-
-# Normal Density (N)
-
-Normal Density je základná kategória používaná pre štandardné priemyselné návrhy.
-
-Používa sa pri:
-
-- väčšine bežných SMD súčiastok,
-- štandardných THD súčiastkach,
-- bežnej sériovej výrobe.
-
-Typické vlastnosti:
-
-- vyvážený pomer veľkosti a spoľahlivosti,
-- štandardné výrobné pravidlá,
-- najčastejšia voľba.
-
+| IPC Density | Označenie | Charakteristika | Typické použitie |
+|-------------|-----------|-----------------|------------------|
+| **Level A** | **M** (Maximum / Most) | Najväčšie pady a najväčšie solder fillets. Poskytuje najrobustnejší spoj a najjednoduchší rework. | Prototypy, priemyselné zariadenia, aplikácie s vibráciami alebo mechanickým namáhaním. |
+| **Level B** | **N** (Nominal / Median) | Kompromis medzi veľkosťou footprintu a spoľahlivosťou spájkovania. Predstavuje odporúčanú a najčastejšie používanú variantu. | Väčšina komerčných elektronických zariadení. |
+| **Level C** | **L** (Least / Minimum) | Najmenšie pady a najmenšie solder fillets, umožňuje najvyššiu hustotu osadenia PCB. Vyžaduje presnejšiu výrobu a montáž. | Miniatúrne zariadenia, mobilná elektronika, vysoká hustota osadenia. |
 
 ---
 
-# Most Density (M)
 
-Most Density používa menšie geometrické rezervy a umožňuje vyššiu hustotu osadenia.
+### Rozdiel medzi jednotlivými hustotami
 
-Používa sa pri:
+Prechod medzi jednotlivými úrovňami hustoty mení najmä:
 
-- miniatúrnych SMD puzdrách.
+- veľkosť medených plôšok (Land Pattern),
+- veľkosť solder filletov (Toe, Heel, Side),
+- veľkosť courtyardu.
 
-Typické vlastnosti:
+Vo všeobecnosti platí:
 
-- menšie plôšky vývodov,
-- vyššie nároky na výrobu DPS,
-- vyššie nároky na presnosť osadenia.
+| Parameter | Level A (M) | Level B (N) | Level C (L) |
+|-----------|-------------|-------------|-------------|
+| Veľkosť plôšok | najväčšia | stredná | najmenšia |
+| Toe fillet | najväčší | stredný | najmenší |
+| Heel fillet | najväčší | stredný | najmenší |
+| Side fillet | najväčší | stredný | najmenší |
+| Courtyard | najväčší | stredný | najmenší |
+| Hustota osadenia | najnižšia | stredná | najvyššia |
+| Možnosť reworku | najlepšia | dobrá | obmedzená |
 
+### Poznámky
+
+- **Level B (N)** je štandardná voľba pre väčšinu návrhov PCB.
+- **Level A (M)** zvyšuje spoľahlivosť spojov za cenu väčšej plochy PCB.
+- **Level C (L)** maximalizuje hustotu osadenia, ale kladie vyššie nároky na výrobu aj montáž.
+- Niektoré puzdrá (napr. **BGA** a niektoré **QFN**) podľa IPC-7351 nemusia mať varianty L/M/N, pretože norma pre ne definuje iba nominálnu geometriu footprintu. :contentReference[oaicite:0]{index=0}
