@@ -131,6 +131,15 @@ Viac: [[Puzdrá ‐ Všeobecná definícia hustoty]]
 
 
 ### Vlastnosti Návrhu
+Tokeny: **C, R, O, D, H**
+
+* _Circular, Rectangle, Oblong, D-Shape, Hole size_
+
+Vlastnosť návrhu dodatočne špecifikuje dané puzdro. Môže obsahovať napríklad tvar a veľkosť použitých otvorov.
+
+Napríklad: CONHDRVF64W254P1200X508Y780H-12N_**R150H90**, ...
+
+Viac: [[Puzdrá ‐ Všeobecná definícia plôšok]]
 
 ---
 
