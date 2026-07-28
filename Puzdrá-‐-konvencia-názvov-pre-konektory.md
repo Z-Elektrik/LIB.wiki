@@ -15,7 +15,7 @@ Prefix začína **CON** a pokračuje kategóriou konektora.
 | **CONHDR** | PCB pin/socket headers (male/female), breakaway alebo pevné, bez mechanického vedenia alebo polarizácie protikusu (unshrouded).<br>Príklad: _Pin Header, Female Header, Machine Pin Header_ |
 | **CONIDC** | IDC box headers (shrouded headers) určené pre ploché káble.<br>Príklad: _IDC Box Header_ |
 | **CONB2B** | Konektory určené výhradne na spojenie dvoch PCB.<br>Príklad: _Mezzanine connectors, Board stacking connectors (Samtec, Hirose DF12)_ |
-| **CONWTB** | Wire-to-board konektory s vlastným párovacím systémom určené pre krimpované vodiče v plastovom housingu.<br>Príklad: _JST PH, JST XH, Molex PicoBlade, MicroFit_ |
+| **CONW2B** | Wire-to-board konektory s vlastným párovacím systémom určené pre krimpované vodiče v plastovom housingu.<br>Príklad: _JST PH, JST XH, Molex PicoBlade, MicroFit_ |
 | **CONFFC** | FFC/FPC konektory pre ploché flexibilné káble.<br>Príklad: _FFC, FPC ZIF_ |
 | **CONFSTN** | Faston konektory a kontakty. |
 | **CONUSB** | USB konektory všetkých štandardov. |
