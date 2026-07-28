@@ -20,7 +20,7 @@ Prefix začína **CON** a pokračuje kategóriou konektora.
 | **CONFSTN** | Faston konektory a kontakty. |
 | **CONUSB** | USB konektory všetkých štandardov. |
 | **CONRJ** | Modulárne telekomunikačné konektory RJxx. |
-| **CONJCK** | Audio a DC jack konektory pre zasúvacie cylindrické kontakty.<br>Príklad: _3.5 mm audio jack, DC barrel jack_ |
+| **CONJACK** | Audio a DC jack konektory pre zasúvacie cylindrické kontakty.<br>Príklad: _3.5 mm audio jack, DC barrel jack_ |
 | **CONRF** | Koaxiálne RF konektory. |
 | **CONTERM** | Svorkovnice, kde sa vodič upína priamo skrutkou alebo pružinou.<br>Príklad: _Phoenix Contact, Weidmüller, WAGO PCB Terminal_ |
 | **CONDSUB** | D-Sub konektory. |
