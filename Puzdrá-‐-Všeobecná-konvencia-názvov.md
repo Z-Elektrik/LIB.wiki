@@ -157,4 +157,5 @@ Názvoslovie, ktoré svoje špecifické definície je detailnejšie popísané n
 
 ---
 
+[[Puzdrá ‐ konvencia názvov pre integrované obvody]]
 [[Puzdrá ‐ konvencia názvov pre konektory]]
