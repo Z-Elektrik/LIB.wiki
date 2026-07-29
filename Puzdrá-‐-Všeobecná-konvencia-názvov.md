@@ -16,7 +16,7 @@ IPC normy vznikli v období, keď puzdro predstavovalo najmä návrh medených p
 ## Všeobecné názvoslovie
 Názvoslovie každého puzdra vychádza z formátu:
 
-        '<Predpona><Parametre><PrimárnyRozmer>-<PočetVývodov><Hustota>_<VlastnostiNávrhu><SpôsobMontáže>_<Výrobca>'
+        '<Predpona><Parametre><PrimárnyRozmer>-<PočetVývodov><Hustota>_<VlastnostiNávrhu>_<SpôsobMontáže>_<OznačenieVýrobcom>_<Výrobca>'
 
 ---
 
