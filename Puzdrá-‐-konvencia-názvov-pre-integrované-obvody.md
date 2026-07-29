@@ -1,6 +1,6 @@
-# IC – integrované obvodové puzdrá
+# IC –  puzdrá pre integrované obvody
 
-Prefix `IC` označuje polovodičové puzdrá určené najmä pre integrované obvody.
+Prefix `IC` označuje polovodičové puzdrá určené pre integrované obvody.
 Nasledujúca časť názvu určuje mechanickú skupinu puzdra podľa konštrukcie, nie podľa
 obchodného názvu výrobcu.
 
