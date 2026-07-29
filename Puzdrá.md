@@ -13,7 +13,14 @@ Puzdro obsahuje:
 
 ## Obsah
 
-- [[Konvencia názvov puzdier]]
-- [[Predpony puzdier]]
-- [[Parametre puzdier]]
-- [[Geometria puzdier]]
+- [[Puzdrá ‐ Všeobecná konvencia názvov]]
+
+- [[Puzdrá ‐ Základné predpony]]
+- [[Puzdrá ‐ Všeobecná definícia orientácie vývodov]]
+- [[Puzdrá ‐ Všeobecný rozmer vývodov]]
+- [[Puzdrá ‐ Všeobecná rozteč vývodov]]
+- [[Puzdrá ‐ Všeobecný primárny rozmer]]
+- [[Puzdrá ‐ Všeobecný počet vývodov]]
+- [[Puzdrá ‐ Všeobecná definícia hustoty]]
+- [[Puzdrá ‐ Všeobecná definícia plôšok]]
+
