@@ -53,24 +53,17 @@ SMD puzdra sú zaradené do skupín podľa jednoduchého kľúča:
 ### Pravidlo zaradenia
 
 Pri zaradení puzdra rozhoduje mechanická konštrukcia puzdra:
+* spôsob montáže (THD/SMD).
 * počet strán s kontaktmi alebo vývodmi,
 * typ kontaktu (vývod, plôška, guľôčka),
-* Tvar vývodov (napr. Gull-wing, J-Lead) sám o sebe neurčuje samostatnú skupinu,
-* spôsob montáže (THD/SMD).
+
+_Tvar vývodov (napr. Gull-wing, J-Lead) sám o sebe neurčuje samostatnú skupinu_
+
 
 ---
 
 
-### Priorita klasifikácie bezvývodových puzdier
-Pri puzdrách bez vonkajších vývodov rozhoduje spôsob hlavného kontaktovania:
-* Spájkovacie guľôčky na spodnej strane → ICBGA
-* Spodné kontaktné plôšky bez vývodov → ICLGA
-* Kontakty po obvode na štyroch stranách → ICQFN
-* Kontakty po obvode na dvoch stranách → ICDFN
 
-Exposed pad alebo tepelná plocha sa nepovažujú za samostatný typ kontaktovania.
+Obchodné označenie výrobcu (napr. SOIC, PowerPAD, MLP, VQFN) neurčuje samostatnú skupinu, pokiaľ nemení základnú mechanickú konštrukciu. 
 
----
-
-
-Obchodné označenie výrobcu (napr. SOIC, PowerPAD, MLP, VQFN) neurčuje samostatnú skupinu, pokiaľ nemení základnú mechanickú konštrukciu.
+Toto označenie môže byť/je pridané pred názvom výrobcu.
