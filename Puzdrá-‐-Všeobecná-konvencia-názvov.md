@@ -26,7 +26,7 @@ Určuje základnú kategóriu komponentu prípadne aj podkategóriu daného prvk
 
 Napríklad: **CAP**C1608, **RES**AH60W768P250D630L, **CONHDR**VF64W254P1200X508Y780H-12N, ...
 
-Zoznam je na stránke [[Základné predpony puzdier]]
+Zoznam je na stránke [[Puzdrá ‐ Základné predpony]]
 
 ---
 
