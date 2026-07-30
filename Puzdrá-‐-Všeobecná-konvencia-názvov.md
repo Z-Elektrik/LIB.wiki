@@ -71,7 +71,7 @@ Token: **W**
 
 * _Width_
 
-Viac: [[Puzdrá - Všeobecný rozmer vývodov]]
+Viac: [[Puzdrá ‐ Všeobecný rozmer vývodov]]
 
 ---
 
