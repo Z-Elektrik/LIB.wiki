@@ -83,7 +83,7 @@ Token: **P**
 
 * _Pitch_
 
-Viac: [[Puzdrá - Všeobecná rozteč vývodov]]
+Viac: [[Puzdrá ‐ Všeobecná rozteč vývodov]]
 
 ---
 
@@ -100,7 +100,7 @@ Primárny rozmer určuje fyzické rozmery tela komponentu bez spájkovacích vý
 
 Napríklad: CAPC**1608**, RESAH60W768P**250D630L**, CONHDRVF64W254P**1200X508Y780H**-12N, ...
 
-Viac: [[Puzdrá - Všeobecný primárny rozmer]]
+Viac: [[Puzdrá ‐ Všeobecný primárny rozmer]]
 
 ---
 
