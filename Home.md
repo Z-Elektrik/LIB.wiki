@@ -1,21 +1,21 @@
 # Z-Elektrik/LIB
 
-Vitajte v dokumentácii Z-Elektrik/LIB.
+Vitajte v dokumentÃ¡cii Z-Elektrik/LIB.
 
-Z-Elektrik/LIB je kninica elektronickıch komponentov pre KiCad.
+Z-Elektrik/LIB je kniÅ¾nica elektronickÃ½ch komponentov pre KiCad.
 
-Kninice obsahujú:
+KniÅ¾nice obsahujÃº:
 
 - symboly komponentov (symbols),
-- puzdrá pre návrh DPS (footprints),
+- puzdrÃ¡ pre nÃ¡vrh DPS (footprints),
 - 3D modely (3dmodels),
-- zdrojové parametrické modely vytvorené vo FreeCADe.
+- zdrojovÃ© parametrickÃ© modely vytvorenÃ© vo FreeCADe.
 
-Cielom nebolo iba vytvorit rozsiahlu databázu komponentov, ale vytvorit konzistentnı systém, v ktorom majú všetky casti komponentu jasnú štruktúru a pravidlá.
+Cielom nebolo iba vytvorit rozsiahlu databÃ¡zu komponentov, ale vytvorit konzistentnÃ½ systÃ©m, v ktorom majÃº vÅ¡etky casti komponentu jasnÃº Å¡truktÃºru a pravidlÃ¡.
 
-## Dokumentácia
+## DokumentÃ¡cia
 
-- [[Úvod]]
+- [[Ãšvod]]
 - [[Filozofia]]
-- [[Štruktúra kniníc]]
-- [[Puzdrá]]
+- [[Å truktÃºra kniÅ¾nÃ­c]]
+- [[PuzdrÃ¡]]
